@@ -72,12 +72,6 @@ first on the users@einsteintoolkit.org mail list.
 Thanks for your
 contributions\!
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=2 "Edit section: Weekly Users Call")\]
-
-</div>
-
 <span id="Weekly_Users_Call"></span>
 
 ## Weekly Users Call
@@ -87,12 +81,6 @@ contributions\!
   - Today's [meeting agenda](/et-docs/meeting_agenda "meeting agenda")
     is on this wiki
 too.
-
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=3 "Edit section: Einstein Toolkit Working Groups and Development Teams")\]
-
-</div>
 
 <span id="Einstein_Toolkit_Working_Groups_and_Development_Teams"></span>
 
@@ -123,21 +111,9 @@ Template](/et-docs/Working_Group_Template "Working Group Template").
   - [Performance
     Optimization](/et-docs/Working_Group_on_Performance_Optimization "Working Group on Performance Optimization")
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=4 "Edit section: Einstein Toolkit workshop information")\]
-
-</div>
-
 <span id="Einstein_Toolkit_workshop_information"></span>
 
 ## Einstein Toolkit workshop information
-
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=5 "Edit section: Current")\]
-
-</div>
 
 <span id="Current"></span>
 
@@ -145,12 +121,6 @@ Template](/et-docs/Working_Group_Template "Working Group Template").
 
   - [EU Einstein Toolkit Workshop,
     Lisbon](https://centra.tecnico.ulisboa.pt/network/grit/einsteintoolkit2018/ "https://centra.tecnico.ulisboa.pt/network/grit/einsteintoolkit2018/")
-
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=6 "Edit section: Past")\]
-
-</div>
 
 <span id="Past"></span>
 
@@ -186,12 +156,6 @@ Template](/et-docs/Working_Group_Template "Working Group Template").
   - [Carpet Developer Workshop Summer
     2010](http://ccrg.rit.edu/~carpet/index.php/Main_Page "http://ccrg.rit.edu/~carpet/index.php/Main_Page")
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=7 "Edit section: Einstein Toolkit Seminars")\]
-
-</div>
-
 <span id="Einstein_Toolkit_Seminars"></span>
 
 ## Einstein Toolkit Seminars
@@ -206,12 +170,6 @@ story voiced proposals, please use the wiki page [Einstein Toolkit
 Seminar
 Proposals](/et-docs/Einstein_Toolkit_Seminar_Proposals "Einstein Toolkit Seminar Proposals").
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=8 "Edit section: Release planning")\]
-
-</div>
-
 <span id="Release_planning"></span>
 
 ## Release planning
@@ -224,12 +182,6 @@ Proposals](/et-docs/Einstein_Toolkit_Seminar_Proposals "Einstein Toolkit Seminar
   - [Release Process](/et-docs/Release_Process "Release Process") -
     Description of the process that we go through for each
 release
-
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=9 "Edit section: Documentation")\]
-
-</div>
 
 <span id="Documentation"></span>
 
@@ -280,12 +232,6 @@ release
     website](/et-docs/Editing_the_Einstein_Toolkit_website "Editing the Einstein Toolkit website")
   - [Licences](/et-docs/Licences "Licences")
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=10 "Edit section: Regression Test Results")\]
-
-</div>
-
 <span id="Regression_Test_Results"></span>
 
 ## Regression Test Results
@@ -296,12 +242,6 @@ SimFactory](/et-docs/Simulation_Factory_Advanced_Tutorial#Test_suites "Simulatio
 Results from automated tests are available at
 [https://build.barrywardell.net](https://build.barrywardell.net "https://build.barrywardell.net").
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=11 "Edit section: Performance Test Results")\]
-
-</div>
-
 <span id="Performance_Test_Results"></span>
 
 ## Performance Test Results
@@ -311,12 +251,6 @@ Results from automated tests are available at
     for the Einstein Toolkit
   - TODO: Scalability benchmark results for the Einstein
 Toolkit
-
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=12 "Edit section: Projects")\]
-
-</div>
 
 <span id="Projects"></span>
 
@@ -357,12 +291,6 @@ Toolkit
   - [Improving the new user
     experience](/et-docs/Improving_the_new_user_experience "Improving the new user experience")
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=13 "Edit section: Maintainers")\]
-
-</div>
-
 <span id="Maintainers"></span>
 
 ## Maintainers
@@ -393,12 +321,6 @@ Toolkit
     servers supporting the Einstein
 Toolkit
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=14 "Edit section: Getting Started with Wikis")\]
-
-</div>
-
 <span id="Getting_Started_with_Wikis"></span>
 
 ## Getting Started with Wikis
@@ -412,140 +334,3 @@ Toolkit
     FAQ](http://www.mediawiki.org/wiki/Help:FAQ "http://www.mediawiki.org/wiki/Help:FAQ")
   - [MediaWiki release mailing
     list](http://mail.wikimedia.org/mailman/listinfo/mediawiki-announce "http://mail.wikimedia.org/mailman/listinfo/mediawiki-announce")
-
-<div class="printfooter">
-
-Retrieved from
-    "<https://docs.einsteintoolkit.org/et-docs/Main_Page>"
-
-</div>
-
-<div class="visualClear">
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="column-one">
-
-<div id="p-cactions" class="portlet">
-
-##### Views
-
-  - <span id="ca-nstab-main">[Article](/et-docs/Main_Page)</span>
-  - <span id="ca-talk">[Discussion](/et-docs/Talk:Main_Page)</span>
-  - <span id="ca-edit">[Edit](/et-docs/index.php?title=Main_Page&action=edit)</span>
-  - <span id="ca-history">[History](/et-docs/index.php?title=Main_Page&action=history)</span>
-
-</div>
-
-<div id="p-personal" class="portlet">
-
-##### Personal tools
-
-<div class="pBody">
-
-  - <span id="pt-login">[Log in / create
-    account](/et-docs/index.php?title=Special:Userlogin&returnto=Main_Page)</span>
-
-</div>
-
-</div>
-
-<div id="p-logo" class="portlet">
-
-[](/et-docs/Main_Page "Main Page")
-
-</div>
-
-<div id="p-navigation" class="portlet">
-
-##### Navigation
-
-<div class="pBody">
-
-  - <span id="n-mainpage">[Main Page](/et-docs/Main_Page)</span>
-  - <span id="n-portal">[Community
-    portal](/et-docs/Einstein_Toolkit_Documentation:Community_Portal)</span>
-  - <span id="n-currentevents">[Current
-    events](/et-docs/Current_events)</span>
-  - <span id="n-recentchanges">[Recent
-    changes](/et-docs/Special:Recentchanges)</span>
-  - <span id="n-randompage">[Random
-    page](/et-docs/Special:Random)</span>
-  - <span id="n-help">[Help](/et-docs/meta:Help:Contents)</span>
-  - <span id="n-sitesupport">[Donations](/et-docs/Einstein_Toolkit_Documentation:Site_support)</span>
-
-</div>
-
-</div>
-
-<div id="p-search" class="portlet">
-
-##### Search
-
-<div id="searchBody" class="pBody">
-
-<div>
-
- 
-
-</div>
-
-</div>
-
-</div>
-
-<div id="p-tb" class="portlet">
-
-##### Toolbox
-
-<div class="pBody">
-
-  - <span id="t-whatlinkshere">[What links
-    here](/et-docs/index.php?title=Special:Whatlinkshere&target=Main_Page)</span>
-  - <span id="t-recentchangeslinked">[Related
-    changes](/et-docs/index.php?title=Special:Recentchangeslinked&target=Main_Page)</span>
-  - <span id="t-upload">[Upload file](/et-docs/Special:Upload)</span>
-  - <span id="t-specialpages">[Special
-    pages](/et-docs/Special:Specialpages)</span>
-  - <span id="t-print">[Printable
-    version](/et-docs/index.php?title=Main_Page&printable=yes)</span>
-  - <span id="t-permalink">[Permanent
-    link](/et-docs/index.php?title=Main_Page&oldid=5221)</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="visualClear">
-
-</div>
-
-<div id="footer">
-
-<div id="f-poweredbyico">
-
-[![MediaWiki](/et-docs/skins/common/images/poweredby_mediawiki_88x31.png)](http://www.mediawiki.org/)
-
-</div>
-
-  - <span id="lastmod">This page was last modified 17:03, 25 June
-    2018.</span>
-  - <span id="viewcount">This page has been accessed 54,675
-    times.</span>
-  - <span id="privacy">[Privacy
-    policy](/et-docs/Einstein_Toolkit_Documentation:Privacy_policy "Einstein Toolkit Documentation:Privacy policy")</span>
-  - <span id="about">[About Einstein Toolkit
-    Documentation](/et-docs/Einstein_Toolkit_Documentation:About "Einstein Toolkit Documentation:About")</span>
-  - <span id="disclaimer">[Disclaimers](/et-docs/Einstein_Toolkit_Documentation:General_disclaimer "Einstein Toolkit Documentation:General disclaimer")</span>
-
-</div>
-
-</div>
