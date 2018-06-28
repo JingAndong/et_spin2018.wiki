@@ -53,12 +53,6 @@ Jump to: [navigation](#column-one), [search](#searchInput)
 </tbody>
 </table>
 
-<div class="editsection" style="float:right;margin-left:5px;">
-
-\[[edit](/et-docs/index.php?title=Main_Page&action=edit&section=1 "Edit section: Instructions")\]
-
-</div>
-
 <span id="Instructions"></span>
 
 ## Instructions
