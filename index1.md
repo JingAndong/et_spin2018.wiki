@@ -1,57 +1,7 @@
-
-
 <div id="column-content">
 
 <div id="content">
 
-<span id="top"></span>
-
-# Main Page
-
-<div id="bodyContent">
-
-### From Einstein Toolkit Documentation
-
-<div id="contentSub">
-
-</div>
-
-<div id="jump-to-nav">
-
-Jump to: [navigation](#column-one), [search](#searchInput)
-
-</div>
-
-<table>
-<colgroup>
-<col style="width: 100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Instructions"><span class="tocnumber">1</span> <span class="toctext">Instructions</span></a></li>
-<li><a href="#Weekly_Users_Call"><span class="tocnumber">2</span> <span class="toctext">Weekly Users Call</span></a></li>
-<li><a href="#Einstein_Toolkit_Working_Groups_and_Development_Teams"><span class="tocnumber">3</span> <span class="toctext">Einstein Toolkit Working Groups and Development Teams</span></a></li>
-<li><a href="#Einstein_Toolkit_workshop_information"><span class="tocnumber">4</span> <span class="toctext">Einstein Toolkit workshop information</span></a>
-<ul>
-<li><a href="#Current"><span class="tocnumber">4.1</span> <span class="toctext">Current</span></a></li>
-<li><a href="#Past"><span class="tocnumber">4.2</span> <span class="toctext">Past</span></a></li>
-</ul></li>
-<li><a href="#Einstein_Toolkit_Seminars"><span class="tocnumber">5</span> <span class="toctext">Einstein Toolkit Seminars</span></a></li>
-<li><a href="#Release_planning"><span class="tocnumber">6</span> <span class="toctext">Release planning</span></a></li>
-<li><a href="#Documentation"><span class="tocnumber">7</span> <span class="toctext">Documentation</span></a></li>
-<li><a href="#Regression_Test_Results"><span class="tocnumber">8</span> <span class="toctext">Regression Test Results</span></a></li>
-<li><a href="#Performance_Test_Results"><span class="tocnumber">9</span> <span class="toctext">Performance Test Results</span></a></li>
-<li><a href="#Projects"><span class="tocnumber">10</span> <span class="toctext">Projects</span></a></li>
-<li><a href="#Maintainers"><span class="tocnumber">11</span> <span class="toctext">Maintainers</span></a></li>
-<li><a href="#Getting_Started_with_Wikis"><span class="tocnumber">12</span> <span class="toctext">Getting Started with Wikis</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
 
 <span id="Instructions"></span>
 
